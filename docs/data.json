@@ -1,7 +1,7 @@
 {
   "title": "Gökdemir Barometresi",
   "subtitle": "En riskli sektörler (TÜİK verisi)",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "groups": [
     {
       "id": "10",
@@ -23,26 +23,26 @@
         {
           "id": "104",
           "name": "Yükseköğretim eğitimi",
-          "score": 64.7,
+          "score": 64.8,
           "color": "#f97316",
           "change": 0.0,
-          "reason": "Yıllık: 57.7% | 12-ay ort: 66.6% | Aylık: 0.0%"
+          "reason": "Yıllık: 57.7% | 12-ay ort: 66.0% | Aylık: 0.0%"
         },
         {
           "id": "102",
           "name": "Ortaöğretim eğitimi (ortaokul ve lise)",
-          "score": 63.1,
+          "score": 63.4,
           "color": "#f97316",
           "change": 0.0,
-          "reason": "Yıllık: 45.2% | 12-ay ort: 52.1% | Aylık: 0.0%"
+          "reason": "Yıllık: 45.2% | 12-ay ort: 50.0% | Aylık: 0.0%"
         },
         {
           "id": "101",
           "name": "Okul öncesi ve temel eğitim (ilkokul)",
-          "score": 58.6,
+          "score": 57.0,
           "color": "#facc15",
-          "change": 0.75,
-          "reason": "Yıllık: 40.1% | 12-ay ort: 49.1% | Aylık: 0.8%"
+          "change": 0.03,
+          "reason": "Yıllık: 40.1% | 12-ay ort: 46.5% | Aylık: 0.0%"
         }
       ]
     },
@@ -64,20 +64,20 @@
       "source_url": "https://veriportali.tuik.gov.tr/tr/press/58287/metadata",
       "children": [
         {
-          "id": "012",
-          "name": "Alkolsüz içecekler",
-          "score": 58.7,
-          "color": "#facc15",
-          "change": 2.61,
-          "reason": "Yıllık: 34.6% | 12-ay ort: 36.1% | Aylık: 2.6%"
-        },
-        {
           "id": "011",
           "name": "Gıda",
-          "score": 53.1,
+          "score": 54.2,
           "color": "#facc15",
-          "change": 3.6,
-          "reason": "Yıllık: 27.1% | 12-ay ort: 32.2% | Aylık: 3.6%"
+          "change": 2.45,
+          "reason": "Yıllık: 31.2% | 12-ay ort: 32.5% | Aylık: 2.5%"
+        },
+        {
+          "id": "012",
+          "name": "Alkolsüz içecekler",
+          "score": 52.3,
+          "color": "#facc15",
+          "change": 0.4,
+          "reason": "Yıllık: 34.8% | 12-ay ort: 36.0% | Aylık: 0.4%"
         }
       ]
     },
@@ -99,36 +99,36 @@
       "source_url": "https://veriportali.tuik.gov.tr/tr/press/58287/metadata",
       "children": [
         {
-          "id": "045",
-          "name": "Elektrik, gaz ve diğer yakıtlar",
-          "score": 75.3,
-          "color": "#dc2626",
-          "change": 3.94,
-          "reason": "Yıllık: 44.5% | 12-ay ort: 39.0% | Aylık: 3.9%"
-        },
-        {
           "id": "043",
           "name": "Konutun bakımı, onarımı ve güvenliği",
-          "score": 69.7,
+          "score": 68.6,
           "color": "#f97316",
-          "change": 1.92,
-          "reason": "Yıllık: 44.6% | 12-ay ort: 38.4% | Aylık: 1.9%"
+          "change": 1.44,
+          "reason": "Yıllık: 45.2% | 12-ay ort: 39.7% | Aylık: 1.4%"
+        },
+        {
+          "id": "045",
+          "name": "Elektrik, gaz ve diğer yakıtlar",
+          "score": 66.1,
+          "color": "#f97316",
+          "change": 0.78,
+          "reason": "Yıllık: 44.7% | 12-ay ort: 39.9% | Aylık: 0.8%"
         },
         {
           "id": "041",
           "name": "Konut için yapılan gerçek kira ödemeleri",
-          "score": 63.5,
+          "score": 59.7,
           "color": "#f97316",
-          "change": 2.55,
-          "reason": "Yıllık: 39.7% | 12-ay ort: 50.5% | Aylık: 2.5%"
+          "change": 1.69,
+          "reason": "Yıllık: 38.6% | 12-ay ort: 48.5% | Aylık: 1.7%"
         },
         {
           "id": "044",
           "name": "Konutla ilgili su temini ve çeşitli hizmetler",
-          "score": 41.2,
+          "score": 41.6,
           "color": "#4ade80",
-          "change": 1.36,
-          "reason": "Yıllık: 24.3% | 12-ay ort: 36.5% | Aylık: 1.4%"
+          "change": 1.47,
+          "reason": "Yıllık: 24.1% | 12-ay ort: 33.7% | Aylık: 1.5%"
         }
       ]
     },
@@ -150,20 +150,20 @@
       "source_url": "https://veriportali.tuik.gov.tr/tr/press/58287/metadata",
       "children": [
         {
-          "id": "023",
-          "name": "Tütün ve tütün ürünleri",
-          "score": 44.2,
-          "color": "#4ade80",
-          "change": 0.0,
-          "reason": "Yıllık: 29.2% | 12-ay ort: 31.4% | Aylık: 0.0%"
-        },
-        {
           "id": "021",
           "name": "Alkollü içecekler",
-          "score": 42.2,
+          "score": 41.0,
           "color": "#4ade80",
-          "change": 0.84,
-          "reason": "Yıllık: 25.2% | 12-ay ort: 26.0% | Aylık: 0.8%"
+          "change": 0.12,
+          "reason": "Yıllık: 25.9% | 12-ay ort: 25.8% | Aylık: 0.1%"
+        },
+        {
+          "id": "023",
+          "name": "Tütün ve tütün ürünleri",
+          "score": 39.8,
+          "color": "#4ade80",
+          "change": 0.0,
+          "reason": "Yıllık: 25.8% | 12-ay ort: 31.0% | Aylık: 0.0%"
         }
       ]
     },
@@ -190,15 +190,15 @@
           "score": 61.3,
           "color": "#f97316",
           "change": 0.0,
-          "reason": "Yıllık: 42.1% | 12-ay ort: 34.9% | Aylık: 0.0%"
+          "reason": "Yıllık: 42.1% | 12-ay ort: 34.7% | Aylık: 0.0%"
         },
         {
           "id": "121",
           "name": "Sigorta",
-          "score": 36.7,
+          "score": 39.2,
           "color": "#4ade80",
-          "change": 1.65,
-          "reason": "Yıllık: 17.6% | 12-ay ort: 17.6% | Aylık: 1.6%"
+          "change": 1.83,
+          "reason": "Yıllık: 19.0% | 12-ay ort: 16.9% | Aylık: 1.8%"
         }
       ]
     },
@@ -222,18 +222,18 @@
         {
           "id": "111",
           "name": "Yiyecek ve içecek sunum hizmetleri",
-          "score": 51.2,
+          "score": 49.1,
           "color": "#facc15",
-          "change": 1.65,
-          "reason": "Yıllık: 30.8% | 12-ay ort: 32.8% | Aylık: 1.6%"
+          "change": 1.1,
+          "reason": "Yıllık: 30.4% | 12-ay ort: 32.5% | Aylık: 1.1%"
         },
         {
           "id": "112",
           "name": "Konaklama hizmetleri",
-          "score": 26.9,
-          "color": "#3b82f6",
-          "change": -3.19,
-          "reason": "Yıllık: 15.9% | 12-ay ort: 27.5% | Aylık: -3.2%"
+          "score": 29.1,
+          "color": "#4ade80",
+          "change": -1.79,
+          "reason": "Yıllık: 17.8% | 12-ay ort: 26.3% | Aylık: -1.8%"
         }
       ]
     },
@@ -255,36 +255,36 @@
       "source_url": "https://veriportali.tuik.gov.tr/tr/press/58287/metadata",
       "children": [
         {
-          "id": "072",
-          "name": "Kişisel ulaşım araçlarının kullanımı",
-          "score": 78.4,
-          "color": "#dc2626",
-          "change": 4.58,
-          "reason": "Yıllık: 53.0% | 12-ay ort: 35.5% | Aylık: 4.6%"
-        },
-        {
           "id": "073",
           "name": "Yolcu taşıma hizmetleri",
-          "score": 62.7,
+          "score": 68.3,
           "color": "#f97316",
-          "change": 0.91,
-          "reason": "Yıllık: 42.4% | 12-ay ort: 45.6% | Aylık: 0.9%"
+          "change": 2.37,
+          "reason": "Yıllık: 43.3% | 12-ay ort: 45.6% | Aylık: 2.4%"
+        },
+        {
+          "id": "072",
+          "name": "Kişisel ulaşım araçlarının kullanımı",
+          "score": 66.1,
+          "color": "#f97316",
+          "change": -0.64,
+          "reason": "Yıllık: 48.0% | 12-ay ort: 37.1% | Aylık: -0.6%"
         },
         {
           "id": "074",
           "name": "Posta ve mal taşımacılığı hizmetleri",
-          "score": 45.4,
+          "score": 44.9,
           "color": "#facc15",
-          "change": 0.75,
-          "reason": "Yıllık: 28.2% | 12-ay ort: 30.1% | Aylık: 0.8%"
+          "change": 0.4,
+          "reason": "Yıllık: 28.6% | 12-ay ort: 29.2% | Aylık: 0.4%"
         },
         {
           "id": "071",
           "name": "Araç satın alımı",
-          "score": 26.5,
+          "score": 23.4,
           "color": "#3b82f6",
-          "change": 0.68,
-          "reason": "Yıllık: 12.2% | 12-ay ort: 18.6% | Aylık: 0.7%"
+          "change": 0.08,
+          "reason": "Yıllık: 11.0% | 12-ay ort: 17.5% | Aylık: 0.1%"
         }
       ]
     },
@@ -308,34 +308,34 @@
         {
           "id": "062",
           "name": "Ayaktan tedavi hizmetleri",
-          "score": 69.6,
+          "score": 68.5,
           "color": "#f97316",
-          "change": 0.48,
-          "reason": "Yıllık: 58.2% | 12-ay ort: 38.2% | Aylık: 0.5%"
+          "change": 0.09,
+          "reason": "Yıllık: 58.1% | 12-ay ort: 40.2% | Aylık: 0.1%"
         },
         {
           "id": "064",
           "name": "Diğer sağlık hizmetleri",
-          "score": 66.1,
+          "score": 61.5,
           "color": "#f97316",
-          "change": 0.9,
-          "reason": "Yıllık: 44.4% | 12-ay ort: 39.4% | Aylık: 0.9%"
+          "change": -0.06,
+          "reason": "Yıllık: 42.7% | 12-ay ort: 39.5% | Aylık: -0.1%"
         },
         {
           "id": "061",
           "name": "İlaçlar ve sağlık ürünleri",
-          "score": 54.6,
+          "score": 51.2,
           "color": "#facc15",
-          "change": 0.58,
-          "reason": "Yıllık: 35.6% | 12-ay ort: 30.7% | Aylık: 0.6%"
+          "change": 0.2,
+          "reason": "Yıllık: 34.1% | 12-ay ort: 32.4% | Aylık: 0.2%"
         },
         {
           "id": "063",
           "name": "Yatarak tedavi hizmetleri",
-          "score": 53.0,
+          "score": 50.9,
           "color": "#facc15",
-          "change": 0.36,
-          "reason": "Yıllık: 35.3% | 12-ay ort: 34.6% | Aylık: 0.4%"
+          "change": -0.07,
+          "reason": "Yıllık: 34.5% | 12-ay ort: 34.5% | Aylık: -0.1%"
         }
       ]
     },
@@ -359,34 +359,34 @@
         {
           "id": "139",
           "name": "Diğer hizmetler",
-          "score": 53.3,
-          "color": "#facc15",
-          "change": 0.19,
-          "reason": "Yıllık: 35.2% | 12-ay ort: 27.4% | Aylık: 0.2%"
+          "score": 62.4,
+          "color": "#f97316",
+          "change": 7.92,
+          "reason": "Yıllık: 31.0% | 12-ay ort: 27.4% | Aylık: 7.9%"
         },
         {
           "id": "133",
           "name": "Sosyal koruma",
-          "score": 40.8,
+          "score": 38.9,
           "color": "#4ade80",
-          "change": 0.91,
-          "reason": "Yıllık: 24.7% | 12-ay ort: 33.2% | Aylık: 0.9%"
+          "change": 0.17,
+          "reason": "Yıllık: 24.9% | 12-ay ort: 31.8% | Aylık: 0.2%"
         },
         {
           "id": "131",
           "name": "Kişisel bakım",
-          "score": 33.5,
+          "score": 31.9,
           "color": "#4ade80",
-          "change": 0.54,
-          "reason": "Yıllık: 18.8% | 12-ay ort: 24.0% | Aylık: 0.5%"
+          "change": 0.37,
+          "reason": "Yıllık: 17.8% | 12-ay ort: 23.0% | Aylık: 0.4%"
         },
         {
           "id": "132",
           "name": "Diğer kişisel eşyalar",
-          "score": 26.7,
+          "score": 23.4,
           "color": "#3b82f6",
-          "change": -0.11,
-          "reason": "Yıllık: 14.9% | 12-ay ort: 25.1% | Aylık: -0.1%"
+          "change": -1.93,
+          "reason": "Yıllık: 13.0% | 12-ay ort: 23.7% | Aylık: -1.9%"
         }
       ]
     },
@@ -410,18 +410,18 @@
         {
           "id": "083",
           "name": "Bilgi ve iletişim hizmetleri",
-          "score": 62.3,
-          "color": "#f97316",
-          "change": 0.42,
-          "reason": "Yıllık: 42.4% | 12-ay ort: 37.1% | Aylık: 0.4%"
+          "score": 57.7,
+          "color": "#facc15",
+          "change": -0.17,
+          "reason": "Yıllık: 39.9% | 12-ay ort: 38.4% | Aylık: -0.2%"
         },
         {
           "id": "081",
           "name": "Bilgi ve iletişim ekipmanları",
-          "score": 31.7,
-          "color": "#4ade80",
-          "change": 2.18,
-          "reason": "Yıllık: 10.4% | 12-ay ort: 7.2% | Aylık: 2.2%"
+          "score": 24.7,
+          "color": "#3b82f6",
+          "change": 0.2,
+          "reason": "Yıllık: 10.2% | 12-ay ort: 7.5% | Aylık: 0.2%"
         }
       ]
     },
@@ -445,50 +445,50 @@
         {
           "id": "094",
           "name": "Eğlence ve dinlence hizmetleri",
-          "score": 49.1,
+          "score": 46.1,
           "color": "#facc15",
-          "change": 1.16,
-          "reason": "Yıllık: 31.0% | 12-ay ort: 40.0% | Aylık: 1.2%"
+          "change": 0.52,
+          "reason": "Yıllık: 30.1% | 12-ay ort: 38.6% | Aylık: 0.5%"
         },
         {
           "id": "096",
           "name": "Kültürel hizmetler",
-          "score": 47.3,
+          "score": 45.5,
           "color": "#facc15",
-          "change": 3.6,
-          "reason": "Yıllık: 21.4% | 12-ay ort: 24.0% | Aylık: 3.6%"
-        },
-        {
-          "id": "097",
-          "name": "Gazete, kitap ve kırtasiye malzemeleri",
-          "score": 37.2,
-          "color": "#4ade80",
-          "change": 0.75,
-          "reason": "Yıllık: 20.9% | 12-ay ort: 21.9% | Aylık: 0.8%"
-        },
-        {
-          "id": "092",
-          "name": "Diğer eğlence malları",
-          "score": 34.6,
-          "color": "#4ade80",
-          "change": 2.53,
-          "reason": "Yıllık: 12.4% | 12-ay ort: 11.8% | Aylık: 2.5%"
+          "change": 2.35,
+          "reason": "Yıllık: 23.6% | 12-ay ort: 22.8% | Aylık: 2.4%"
         },
         {
           "id": "093",
           "name": "Bahçe ürünleri ve ev hayvanları",
-          "score": 29.7,
+          "score": 33.0,
           "color": "#4ade80",
-          "change": -7.1,
-          "reason": "Yıllık: 15.6% | 12-ay ort: 15.5% | Aylık: -7.1%"
+          "change": 7.99,
+          "reason": "Yıllık: 6.7% | 12-ay ort: 14.2% | Aylık: 8.0%"
+        },
+        {
+          "id": "097",
+          "name": "Gazete, kitap ve kırtasiye malzemeleri",
+          "score": 32.2,
+          "color": "#4ade80",
+          "change": -0.52,
+          "reason": "Yıllık: 19.0% | 12-ay ort: 21.6% | Aylık: -0.5%"
         },
         {
           "id": "098",
           "name": "Paket turlar ve tatiller",
-          "score": 29.2,
+          "score": 30.6,
           "color": "#4ade80",
-          "change": -1.34,
-          "reason": "Yıllık: 17.2% | 12-ay ort: 22.8% | Aylık: -1.3%"
+          "change": 0.51,
+          "reason": "Yıllık: 16.3% | 12-ay ort: 22.1% | Aylık: 0.5%"
+        },
+        {
+          "id": "092",
+          "name": "Diğer eğlence malları",
+          "score": 27.7,
+          "color": "#4ade80",
+          "change": 0.8,
+          "reason": "Yıllık: 11.8% | 12-ay ort: 11.7% | Aylık: 0.8%"
         }
       ]
     },
@@ -510,52 +510,52 @@
       "source_url": "https://veriportali.tuik.gov.tr/tr/press/58287/metadata",
       "children": [
         {
-          "id": "053",
-          "name": "Ev aletleri",
-          "score": 47.3,
-          "color": "#facc15",
-          "change": 2.52,
-          "reason": "Yıllık: 24.6% | 12-ay ort: 23.2% | Aylık: 2.5%"
-        },
-        {
           "id": "056",
           "name": "Rutin ev bakımı için mal ve hizmetler",
-          "score": 43.1,
-          "color": "#4ade80",
-          "change": -0.09,
-          "reason": "Yıllık: 28.2% | 12-ay ort: 29.0% | Aylık: -0.1%"
-        },
-        {
-          "id": "055",
-          "name": "Ev ve bahçe alet ve ekipmanları",
-          "score": 41.5,
-          "color": "#4ade80",
-          "change": 1.13,
-          "reason": "Yıllık: 23.2% | 12-ay ort: 20.5% | Aylık: 1.1%"
+          "score": 47.0,
+          "color": "#facc15",
+          "change": 1.34,
+          "reason": "Yıllık: 28.0% | 12-ay ort: 28.9% | Aylık: 1.3%"
         },
         {
           "id": "051",
           "name": "Mobilya, mefruşat ve halılar",
-          "score": 37.2,
+          "score": 39.8,
           "color": "#4ade80",
-          "change": 0.05,
-          "reason": "Yıllık: 22.5% | 12-ay ort: 20.8% | Aylık: 0.1%"
+          "change": 0.92,
+          "reason": "Yıllık: 22.4% | 12-ay ort: 20.7% | Aylık: 0.9%"
+        },
+        {
+          "id": "053",
+          "name": "Ev aletleri",
+          "score": 36.1,
+          "color": "#4ade80",
+          "change": -0.95,
+          "reason": "Yıllık: 22.5% | 12-ay ort: 22.7% | Aylık: -0.9%"
+        },
+        {
+          "id": "055",
+          "name": "Ev ve bahçe alet ve ekipmanları",
+          "score": 35.8,
+          "color": "#4ade80",
+          "change": 0.67,
+          "reason": "Yıllık: 19.9% | 12-ay ort: 20.5% | Aylık: 0.7%"
         },
         {
           "id": "052",
           "name": "Ev tekstilleri",
-          "score": 32.7,
+          "score": 30.5,
           "color": "#4ade80",
-          "change": 1.0,
-          "reason": "Yıllık: 16.3% | 12-ay ort: 18.5% | Aylık: 1.0%"
+          "change": -0.04,
+          "reason": "Yıllık: 16.9% | 12-ay ort: 18.0% | Aylık: -0.0%"
         },
         {
           "id": "054",
           "name": "Züccaciye, yemek takımı ve ev gereçleri",
-          "score": 32.7,
+          "score": 30.1,
           "color": "#4ade80",
-          "change": 1.02,
-          "reason": "Yıllık: 15.7% | 12-ay ort: 14.9% | Aylık: 1.0%"
+          "change": -0.17,
+          "reason": "Yıllık: 16.2% | 12-ay ort: 14.8% | Aylık: -0.2%"
         }
       ]
     },
@@ -579,18 +579,18 @@
         {
           "id": "031",
           "name": "Giyim",
-          "score": 45.3,
-          "color": "#facc15",
-          "change": 13.21,
-          "reason": "Yıllık: 14.7% | 12-ay ort: 11.3% | Aylık: 13.2%"
+          "score": 31.9,
+          "color": "#4ade80",
+          "change": 0.8,
+          "reason": "Yıllık: 15.2% | 12-ay ort: 11.8% | Aylık: 0.8%"
         },
         {
           "id": "032",
           "name": "Ayakkabılar",
-          "score": 32.1,
-          "color": "#4ade80",
-          "change": 8.56,
-          "reason": "Yıllık: 5.2% | 12-ay ort: 9.2% | Aylık: 8.6%"
+          "score": 20.0,
+          "color": "#3b82f6",
+          "change": 1.05,
+          "reason": "Yıllık: 4.3% | 12-ay ort: 8.7% | Aylık: 1.1%"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T06:04:47",
+  "scraped_at": "2026-12-04T14:14:20",
   "total_sectors": 13,
   "families": [
     {
@@ -20,16 +20,16 @@
             {
               "id": "011",
               "name": "Gıda",
-              "monthly_change": 3.6,
-              "annual_change": 27.08,
-              "twelve_month_avg": 32.18
+              "monthly_change": 2.45,
+              "annual_change": 31.17,
+              "twelve_month_avg": 32.54
             },
             {
               "id": "012",
               "name": "Alkolsüz içecekler",
-              "monthly_change": 2.61,
-              "annual_change": 34.57,
-              "twelve_month_avg": 36.09
+              "monthly_change": 0.4,
+              "annual_change": 34.84,
+              "twelve_month_avg": 36.01
             }
           ]
         },
@@ -44,16 +44,16 @@
             {
               "id": "021",
               "name": "Alkollü içecekler",
-              "monthly_change": 0.84,
-              "annual_change": 25.25,
-              "twelve_month_avg": 25.99
+              "monthly_change": 0.12,
+              "annual_change": 25.92,
+              "twelve_month_avg": 25.75
             },
             {
               "id": "023",
               "name": "Tütün ve tütün ürünleri",
               "monthly_change": 0.0,
-              "annual_change": 29.18,
-              "twelve_month_avg": 31.41
+              "annual_change": 25.83,
+              "twelve_month_avg": 30.99
             }
           ]
         },
@@ -68,16 +68,16 @@
             {
               "id": "031",
               "name": "Giyim",
-              "monthly_change": 13.21,
-              "annual_change": 14.67,
-              "twelve_month_avg": 11.26
+              "monthly_change": 0.8,
+              "annual_change": 15.17,
+              "twelve_month_avg": 11.8
             },
             {
               "id": "032",
               "name": "Ayakkabılar",
-              "monthly_change": 8.56,
-              "annual_change": 5.19,
-              "twelve_month_avg": 9.16
+              "monthly_change": 1.05,
+              "annual_change": 4.33,
+              "twelve_month_avg": 8.66
             }
           ]
         },
@@ -92,30 +92,30 @@
             {
               "id": "041",
               "name": "Konut için yapılan gerçek kira ödemeleri",
-              "monthly_change": 2.55,
-              "annual_change": 39.71,
-              "twelve_month_avg": 50.53
+              "monthly_change": 1.69,
+              "annual_change": 38.62,
+              "twelve_month_avg": 48.45
             },
             {
               "id": "043",
               "name": "Konutun bakımı, onarımı ve güvenliği",
-              "monthly_change": 1.92,
-              "annual_change": 44.63,
-              "twelve_month_avg": 38.44
+              "monthly_change": 1.44,
+              "annual_change": 45.18,
+              "twelve_month_avg": 39.69
             },
             {
               "id": "044",
               "name": "Konutla ilgili su temini ve çeşitli hizmetler",
-              "monthly_change": 1.36,
-              "annual_change": 24.29,
-              "twelve_month_avg": 36.54
+              "monthly_change": 1.47,
+              "annual_change": 24.06,
+              "twelve_month_avg": 33.66
             },
             {
               "id": "045",
               "name": "Elektrik, gaz ve diğer yakıtlar",
-              "monthly_change": 3.94,
-              "annual_change": 44.48,
-              "twelve_month_avg": 39.03
+              "monthly_change": 0.78,
+              "annual_change": 44.72,
+              "twelve_month_avg": 39.91
             }
           ]
         },
@@ -130,44 +130,44 @@
             {
               "id": "051",
               "name": "Mobilya, mefruşat ve halılar",
-              "monthly_change": 0.05,
-              "annual_change": 22.5,
-              "twelve_month_avg": 20.83
+              "monthly_change": 0.92,
+              "annual_change": 22.44,
+              "twelve_month_avg": 20.7
             },
             {
               "id": "052",
               "name": "Ev tekstilleri",
-              "monthly_change": 1.0,
-              "annual_change": 16.26,
-              "twelve_month_avg": 18.46
+              "monthly_change": -0.04,
+              "annual_change": 16.92,
+              "twelve_month_avg": 18.04
             },
             {
               "id": "053",
               "name": "Ev aletleri",
-              "monthly_change": 2.52,
-              "annual_change": 24.61,
-              "twelve_month_avg": 23.22
+              "monthly_change": -0.95,
+              "annual_change": 22.53,
+              "twelve_month_avg": 22.7
             },
             {
               "id": "054",
               "name": "Züccaciye, yemek takımı ve ev gereçleri",
-              "monthly_change": 1.02,
-              "annual_change": 15.68,
-              "twelve_month_avg": 14.9
+              "monthly_change": -0.17,
+              "annual_change": 16.22,
+              "twelve_month_avg": 14.85
             },
             {
               "id": "055",
               "name": "Ev ve bahçe alet ve ekipmanları",
-              "monthly_change": 1.13,
-              "annual_change": 23.21,
-              "twelve_month_avg": 20.46
+              "monthly_change": 0.67,
+              "annual_change": 19.85,
+              "twelve_month_avg": 20.5
             },
             {
               "id": "056",
               "name": "Rutin ev bakımı için mal ve hizmetler",
-              "monthly_change": -0.09,
-              "annual_change": 28.18,
-              "twelve_month_avg": 29.01
+              "monthly_change": 1.34,
+              "annual_change": 27.97,
+              "twelve_month_avg": 28.86
             }
           ]
         },
@@ -182,30 +182,30 @@
             {
               "id": "061",
               "name": "İlaçlar ve sağlık ürünleri",
-              "monthly_change": 0.58,
-              "annual_change": 35.58,
-              "twelve_month_avg": 30.67
+              "monthly_change": 0.2,
+              "annual_change": 34.07,
+              "twelve_month_avg": 32.38
             },
             {
               "id": "062",
               "name": "Ayaktan tedavi hizmetleri",
-              "monthly_change": 0.48,
-              "annual_change": 58.21,
-              "twelve_month_avg": 38.22
+              "monthly_change": 0.09,
+              "annual_change": 58.07,
+              "twelve_month_avg": 40.19
             },
             {
               "id": "063",
               "name": "Yatarak tedavi hizmetleri",
-              "monthly_change": 0.36,
-              "annual_change": 35.28,
-              "twelve_month_avg": 34.62
+              "monthly_change": -0.07,
+              "annual_change": 34.55,
+              "twelve_month_avg": 34.53
             },
             {
               "id": "064",
               "name": "Diğer sağlık hizmetleri",
-              "monthly_change": 0.9,
-              "annual_change": 44.41,
-              "twelve_month_avg": 39.4
+              "monthly_change": -0.06,
+              "annual_change": 42.68,
+              "twelve_month_avg": 39.45
             }
           ]
         },
@@ -220,30 +220,30 @@
             {
               "id": "071",
               "name": "Araç satın alımı",
-              "monthly_change": 0.68,
-              "annual_change": 12.15,
-              "twelve_month_avg": 18.63
+              "monthly_change": 0.08,
+              "annual_change": 10.98,
+              "twelve_month_avg": 17.54
             },
             {
               "id": "072",
               "name": "Kişisel ulaşım araçlarının kullanımı",
-              "monthly_change": 4.58,
-              "annual_change": 53.01,
-              "twelve_month_avg": 35.55
+              "monthly_change": -0.64,
+              "annual_change": 48.02,
+              "twelve_month_avg": 37.12
             },
             {
               "id": "073",
               "name": "Yolcu taşıma hizmetleri",
-              "monthly_change": 0.91,
-              "annual_change": 42.42,
-              "twelve_month_avg": 45.63
+              "monthly_change": 2.37,
+              "annual_change": 43.27,
+              "twelve_month_avg": 45.62
             },
             {
               "id": "074",
               "name": "Posta ve mal taşımacılığı hizmetleri",
-              "monthly_change": 0.75,
-              "annual_change": 28.23,
-              "twelve_month_avg": 30.09
+              "monthly_change": 0.4,
+              "annual_change": 28.62,
+              "twelve_month_avg": 29.24
             }
           ]
         },
@@ -258,16 +258,16 @@
             {
               "id": "081",
               "name": "Bilgi ve iletişim ekipmanları",
-              "monthly_change": 2.18,
-              "annual_change": 10.4,
-              "twelve_month_avg": 7.24
+              "monthly_change": 0.2,
+              "annual_change": 10.25,
+              "twelve_month_avg": 7.46
             },
             {
               "id": "083",
               "name": "Bilgi ve iletişim hizmetleri",
-              "monthly_change": 0.42,
-              "annual_change": 42.41,
-              "twelve_month_avg": 37.12
+              "monthly_change": -0.17,
+              "annual_change": 39.85,
+              "twelve_month_avg": 38.41
             }
           ]
         },
@@ -282,44 +282,44 @@
             {
               "id": "092",
               "name": "Diğer eğlence malları",
-              "monthly_change": 2.53,
-              "annual_change": 12.39,
-              "twelve_month_avg": 11.82
+              "monthly_change": 0.8,
+              "annual_change": 11.8,
+              "twelve_month_avg": 11.68
             },
             {
               "id": "093",
               "name": "Bahçe ürünleri ve ev hayvanları",
-              "monthly_change": -7.1,
-              "annual_change": 15.61,
-              "twelve_month_avg": 15.49
+              "monthly_change": 7.99,
+              "annual_change": 6.73,
+              "twelve_month_avg": 14.22
             },
             {
               "id": "094",
               "name": "Eğlence ve dinlence hizmetleri",
-              "monthly_change": 1.16,
-              "annual_change": 31.04,
-              "twelve_month_avg": 40.05
+              "monthly_change": 0.52,
+              "annual_change": 30.14,
+              "twelve_month_avg": 38.6
             },
             {
               "id": "096",
               "name": "Kültürel hizmetler",
-              "monthly_change": 3.6,
-              "annual_change": 21.45,
-              "twelve_month_avg": 24.0
+              "monthly_change": 2.35,
+              "annual_change": 23.57,
+              "twelve_month_avg": 22.75
             },
             {
               "id": "097",
               "name": "Gazete, kitap ve kırtasiye malzemeleri",
-              "monthly_change": 0.75,
-              "annual_change": 20.94,
-              "twelve_month_avg": 21.93
+              "monthly_change": -0.52,
+              "annual_change": 19.0,
+              "twelve_month_avg": 21.57
             },
             {
               "id": "098",
               "name": "Paket turlar ve tatiller",
-              "monthly_change": -1.34,
-              "annual_change": 17.2,
-              "twelve_month_avg": 22.79
+              "monthly_change": 0.51,
+              "annual_change": 16.32,
+              "twelve_month_avg": 22.09
             }
           ]
         },
@@ -334,23 +334,23 @@
             {
               "id": "101",
               "name": "Okul öncesi ve temel eğitim (ilkokul)",
-              "monthly_change": 0.75,
-              "annual_change": 40.07,
-              "twelve_month_avg": 49.14
+              "monthly_change": 0.03,
+              "annual_change": 40.11,
+              "twelve_month_avg": 46.55
             },
             {
               "id": "102",
               "name": "Ortaöğretim eğitimi (ortaokul ve lise)",
               "monthly_change": 0.0,
               "annual_change": 45.22,
-              "twelve_month_avg": 52.1
+              "twelve_month_avg": 49.98
             },
             {
               "id": "104",
               "name": "Yükseköğretim eğitimi",
               "monthly_change": 0.0,
               "annual_change": 57.71,
-              "twelve_month_avg": 66.61
+              "twelve_month_avg": 66.04
             }
           ]
         },
@@ -365,16 +365,16 @@
             {
               "id": "111",
               "name": "Yiyecek ve içecek sunum hizmetleri",
-              "monthly_change": 1.65,
-              "annual_change": 30.77,
-              "twelve_month_avg": 32.76
+              "monthly_change": 1.1,
+              "annual_change": 30.45,
+              "twelve_month_avg": 32.46
             },
             {
               "id": "112",
               "name": "Konaklama hizmetleri",
-              "monthly_change": -3.19,
-              "annual_change": 15.87,
-              "twelve_month_avg": 27.54
+              "monthly_change": -1.79,
+              "annual_change": 17.75,
+              "twelve_month_avg": 26.29
             }
           ]
         },
@@ -389,16 +389,16 @@
             {
               "id": "121",
               "name": "Sigorta",
-              "monthly_change": 1.65,
-              "annual_change": 17.64,
-              "twelve_month_avg": 17.57
+              "monthly_change": 1.83,
+              "annual_change": 19.03,
+              "twelve_month_avg": 16.87
             },
             {
               "id": "122",
               "name": "Finansal hizmetler",
               "monthly_change": 0.0,
               "annual_change": 42.13,
-              "twelve_month_avg": 34.85
+              "twelve_month_avg": 34.67
             }
           ]
         },
@@ -413,30 +413,30 @@
             {
               "id": "131",
               "name": "Kişisel bakım",
-              "monthly_change": 0.54,
-              "annual_change": 18.77,
-              "twelve_month_avg": 23.99
+              "monthly_change": 0.37,
+              "annual_change": 17.82,
+              "twelve_month_avg": 23.02
             },
             {
               "id": "132",
               "name": "Diğer kişisel eşyalar",
-              "monthly_change": -0.11,
-              "annual_change": 14.91,
-              "twelve_month_avg": 25.09
+              "monthly_change": -1.93,
+              "annual_change": 13.04,
+              "twelve_month_avg": 23.74
             },
             {
               "id": "133",
               "name": "Sosyal koruma",
-              "monthly_change": 0.91,
-              "annual_change": 24.68,
-              "twelve_month_avg": 33.23
+              "monthly_change": 0.17,
+              "annual_change": 24.85,
+              "twelve_month_avg": 31.81
             },
             {
               "id": "139",
               "name": "Diğer hizmetler",
-              "monthly_change": 0.19,
-              "annual_change": 35.2,
-              "twelve_month_avg": 27.42
+              "monthly_change": 7.92,
+              "annual_change": 30.97,
+              "twelve_month_avg": 27.37
             }
           ]
         }
